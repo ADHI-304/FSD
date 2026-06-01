@@ -1,0 +1,84 @@
+FSD - 01
+
+1) Java is a high level programming language.
+2) PL - Artificial language, express or run computation and calculations.
+3) Mainly used for developing platform independent applications - it can be used on any OS, provided that there is a JRE present or installed.
+4) .java is a text file which is compiled and converted to a .class file and this file is understood by the machine.
+5) After installing java we have to reference two environment variables in order to access java from anywhere in the system.
+   - JAVA_HOME - where the jdk is present.
+   - PATH - already present inside the environmental variables and we can add new paths.
+Note: a java .class file(bc) created in one OS will run in any other OS which has got the JRE(JVM) installed.
+
+6) Different java platforms:
+   - java SE(Standard Edition) - free and anyone can use.
+   - java SE(Enterprise Edition) - highlevel and paid.
+   - java ME(Micro Edition) - develop and run applications like mobile devices(nokia).
+   - java FX(Effects) - the visual effects and the GUI.
+
+7)To check if java is installed or not: open cmd and type "java -version".
+
+First java program:
+  - A java program must contain a class or an interface.
+  - Create new project.
+  - Right click on src and create a new class.
+  - The starting point of a java program is "public static void main(String[] args)".
+  - To printout a statement to the display or some text on console we use "System.out.println()".
+  - Static is a java modifier to make a method or property accessible with class name.
+  - Under public class we have methods, the main method got one argument (String[] args) known as command line argument.
+  - When we compile a java program, java compiler will create a .class file with the name of the class in the program.
+  - If static keyword is not writtern in the main method, the java file can be compiled without giving the same class name.
+ 
+javap tool:
+  - stands for java profiler.
+  - dis-assembler tool for java.
+  - used to display all the contents of a java class.
+ 
+String and System:
+  - two predefined class of java.
+  - present in java.lang package.
+ 
+System.out.println:
+  - System is a class.
+  - out is a static member of  java.io.PrintStream in System class - refer it as System.out.
+  - println(String) is a method of java.io.PrintStream.
+ 
+Points about a java program:
+  - case sensitive.
+  - first letter of each word in a class should be capital.
+  - all method names and variable names should start with lower case and thereafter each inner word's first letter should be capital letters.
+
+Java identifiers:
+  - can have alphanumeric characters, and special characters.
+  - should begin with a letter, $ or _ and not with a number.
+  - a keyword should not be used as an identifier.
+  - are case sensitive.
+  - no space is allowed between the characters of a identifier. 
+ 
+DEPLOYMENT:
+ 
+(3 environments in github: dev, staging, production).
+
+Types of deployment:
+  - Continuous deployment (ArgoCD).
+  - Blue-green deployment (new version (green) to old version (blue) when there is an error in green, transfer rate is 100%).
+  - Canary deployment (Transfers only 15%, depends on developer to the new env/version and checks for no errors from naive users).
+  - Shadow deployment (Both versions will be running in parallel).
+
+DATATYPES IN JAVA:
+ - 2 types : Primitive and abstract.
+ - They are the keywords of java used to specify the type of data that can be stored in a variable and also to allocate memory.
+ - Primitive datatyped are further classified as:
+   - Numeric:
+     -Integer:
+	   - byte: 1 byte
+	   - short: 2 bytes
+	   - int: 4 bytes
+	   - long: 8 bytes 
+     - Real / floating:
+	   - float: 4 bytes
+	   - double: 8 bytes
+   - Character:
+     - char: 2 bytes
+   - Boolean: 1 bit
+
+Note: range of values that can be stored is from -2 ** (n -1) to 2 ** (n - 1) - 1, where n is the no of bits.
